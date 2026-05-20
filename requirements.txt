@@ -1,0 +1,36 @@
+# Core dependencies
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# HuggingFace ecosystem
+diffusers>=0.31.0
+transformers>=4.45.0
+accelerate>=0.33.0
+huggingface-hub>=0.24.0
+
+# Tokenization
+sentencepiece>=0.2.0
+protobuf>=4.24.0
+
+# Image processing
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Fine-tuning (optional)
+peft>=0.12.0
+bitsandbytes>=0.42.0
+datasets>=2.18.0
+
+# Speed optimizations (optional)
+# flash-attn>=2.5.0      # Install separately: pip install flash-attn --no-build-isolation
+# xformers>=0.0.23        # Alternative: pip install xformers
+
+# Training utilities (optional)
+tqdm>=4.66.0
+wandb>=0.16.0            # Logging
+tensorboard>=2.15.0      # Alternative logging
+
+# Notebook support (optional)
+ipython>=8.0.0
+matplotlib>=3.7.0
